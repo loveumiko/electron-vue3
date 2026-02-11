@@ -1,0 +1,61 @@
+{
+  "data": {
+    "list": [
+      {
+        "bgColor": "#66D2A0",
+        "titleColor": "#ffffff",
+        "contentColor": "#ffffff",
+        "radioValue": "4",
+        "title": "便签模块实现（第六期）",
+        "content": "1. 项目框架搭建（已完成）；\n2. 项目布局菜单（已完成）；\n3. 首页功能点（已完成）；\n4. 微信多开功能（已完成）；\n5. 文件管理（已完成）；\n6. **便签随机（本篇）**；\n7. 关闭桌面；\n8. 电脑右下角菜单;\n9. 打开本地文件夹；\n10. 安装包打包运行；\n11. 框架包打包运行；\n12. 应用操作日志；",
+        "path": "D:/1208/vue3-electron-vite/src/renderer/src/file/noteModePathJson.json",
+        "id": 1,
+        "createTime": "2026/2/10 17:11:19"
+      },
+      {
+        "bgColor": "#A366D2",
+        "titleColor": "#ffffff",
+        "contentColor": "#ffffff",
+        "radioValue": "5",
+        "title": "对事业热爱坚持的诗句：",
+        "content": "（一）不飞则已，一飞冲天。不鸣则已，一鸣惊人。\n（二）有志者事竟成，破釜沉舟，百二秦关终属楚。\n（三）古之立大事者，不惟有超世之才，亦必有坚忍不拔之志。\n（四）老骥伏枥，志在千里；烈士暮年，壮心不已。\n（五）天将降大任于是人也，必先苦其心志，劳其筋骨。\n（六）不登高山，不知天之高也。不临深溪，不知地之厚也\n（七）心有丘壑，行有万里；志存高远，终有所成\n（八）为业笃行，不畏道阻；初心如磐，方得始终\n（十二）志以勤为径，业以恒为基；勉之不松懈，终能摘星芒\n\n=======================================\n\n （一）山水有相逢，来日皆可期",
+        "path": "D:/1208/vue3-electron-vite/src/renderer/src/file/noteModePathJson.json",
+        "id": 2,
+        "createTime": "2026/2/11 13:28:15"
+      },
+      {
+        "bgColor": "#FFE066",
+        "titleColor": "#222222",
+        "contentColor": "#222222",
+        "radioValue": "0",
+        "title": "每日智慧",
+        "content": "你话多，说明你蠢，你话很多说明你很蠢，\n说话其实就这三个目的，让人高兴，让人办事，\n让自己赚钱，成年人最顶级的自律就是，\n控制没有价值的分享，记住，这个社交法则，\n别人不问，你就不说，别人问了就回一半，\n听到别人聊八卦，不说不传，不参与亲友聚会,\n被问近况时统一回复,一般还行，差不多，记住\n人诚于言，败于嘴,管住嘴是智慧，守住心是格局。\n",
+        "path": "D:/1208/vue3-electron-vite/src/renderer/src/file/noteModePathJson.json",
+        "id": 3,
+        "createTime": "2026/1/19 15:03:06"
+      },
+      {
+        "bgColor": "#66C2D2",
+        "titleColor": "#222222",
+        "contentColor": "#222222",
+        "radioValue": "0",
+        "title": "山水有相逢，来日皆可期",
+        "content": "（一）不飞则已，一飞冲天。不鸣则已，一鸣惊人。\n（二）有志者事竟成，破釜沉舟，百二秦关终属楚。\n（三）古之立大事者，不惟有超世之才，亦必有坚忍不拔之志。\n（四）老骥伏枥，志在千里；烈士暮年，壮心不已。\n（五）天将降大任于是人也，必先苦其心志，劳其筋骨。\n（六）不登高山，不知天之高也。不临深溪，不知地之厚也\n（七）心有丘壑，行有万里；志存高远，终有所成\n（八）为业笃行，不畏道阻；初心如磐，方得始终\n（十二）志以勤为径，业以恒为基；勉之不松懈，终能摘星芒\n\n=======================================\n\n （一）山水有相逢，来日皆可期",
+        "path": "D:/1208/vue3-electron-vite/src/renderer/src/file/noteModePathJson.json",
+        "id": 4,
+        "createTime": "2026/1/19 15:03:09"
+      },
+      {
+        "bgColor": "#ffffff",
+        "titleColor": "#000000",
+        "contentColor": "#000000",
+        "radioValue": "0",
+        "title": "新便签",
+        "content": "",
+        "path": "D:/1208/vue3-electron-vite/src/renderer/src/file/noteModePathJson.json",
+        "id": 5,
+        "createTime": "2026/2/11 13:28:19"
+      }
+    ]
+  }
+}

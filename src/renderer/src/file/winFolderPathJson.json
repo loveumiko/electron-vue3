@@ -1,0 +1,16 @@
+{
+  "data": {
+    "list": [
+      {
+        "name": "村上春树",
+        "fullPath": "D:/冒烟",
+        "folder": "D盘",
+        "content": "",
+        "selectFile": "文件夹",
+        "id": 1,
+        "createTime": "2026/2/11 13:29:00",
+        "path": "D:/1208/vue3-electron-vite/src/renderer/src/file/winFolderPathJson.json"
+      }
+    ]
+  }
+}
